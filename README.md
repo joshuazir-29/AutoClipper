@@ -1,0 +1,2 @@
+# AutoClipper
+Clipper
